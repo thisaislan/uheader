@@ -1,0 +1,24 @@
+{
+    "name": "thisaislan.uheader",
+    "version": "1.0.0",
+    "unity": "2021.3",
+    "displayName": "UHeader",
+    "description": "Customizable Inspector headers for Unity. Style-as-object, presets, inline overrides, and zero player-build bloat.",
+    "documentationUrl": "https://github.com/thisaislan/uheader",
+    "changelogUrl": "https://github.com/thisaislan/uheader/main/CHANGELOG.md",
+    "licensesUrl": "https://github.com/thisaislan/uheader/blob/main/LICENSE.md",
+    "keywords": [
+      "inspector",
+      "header",
+      "editor-tool",
+      "custom-attribute",
+      "styling"
+    ],
+    "category": "Tools",
+    "dependencies": {
+    },
+    "author": {
+    "name": "thisaislan",
+    "url": "https://github.com/thisaislan"
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "name": "Thisaislan.UHeader.Runtime",
+    "rootNamespace": "Thisaislan.UHeader",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
